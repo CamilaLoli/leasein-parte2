@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contáctanos | Cotiza alquiler de laptops y equipos - Leasein</title>
+    <meta name="description" content="¿Necesitas alquilar laptops o equipos tecnológicos para tu empresa? Contáctanos y recibe una cotización a medida.">
+    
+    <!-- Demo del reto técnico: no indexar -->
+    <meta name="robots" content="noindex, nofollow">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Contáctanos | Alquiler de laptops para empresas - Leasein">
+    <meta property="og:description" content="Cuéntanos qué equipos necesitas y te respondemos pronto.">
+
+    <link rel="stylesheet" href="styles.css">
+
+</head>
+<body>
+    <section class="lsn-contacto">
+        <h2 class="lsn-titulo">Contáctanos</h2>
+        <p class="lsn-subtitulo">Cuéntanos qué equipos necesitas y te respondemos pronto.</p>
+
+        <form id="lsn-form" class="lsn-form" novalidate>
+            <div class="lsn-campo">
+                <label for="lsn-nombre">Nombre</label>
+                <input id="lsn-nombre" name="nombre" type="text" autocomplete="name" maxlength="100">
+                <small id="lsn-error-nombre" class="lsn-error" aria-live="polite"></small>
+            </div>
+
+            <div class="lsn-campo">
+                <label for="lsn-email">Email</label>
+                <input id="lsn-email" name="email" type="email" autocomplete="email" maxlength="150">
+                <small id="lsn-error-email" class="lsn-error" aria-live="polite"></small>
+            </div>
+
+            <div class="lsn-campo lsn-campo--mensaje">
+                <label for="lsn-mensaje">Mensaje</label>
+                <textarea id="lsn-mensaje" name="mensaje" rows="5" maxlength="2000"></textarea>
+                <div id="lsn-ayuda" class="lsn-ayuda" role="tooltip" hidden>No compartas datos sensibles</div>
+                <small id="lsn-error-mensaje" class="lsn-error" aria-live="polite"></small>
+            </div>
+
+            <button type="submit" class="lsn-boton">Enviar</button>
+            <p id="lsn-estado" class="lsn-estado" role="status"></p>
+        </form>
+    </section>
+    <script src="app.js"></script>
+</body>
+</html>
