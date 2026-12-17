@@ -1,0 +1,34 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; background: #f5f6f8; color: #1d2433; }
+
+.lsn-contacto { max-width: 560px; margin: 40px auto; padding: 28px 24px; background: #fff; border-radius: 16px; box-shadow: 0 8px 30px rgba(29, 36, 51, .08); }
+.lsn-titulo { margin: 0 0 4px; font-size: 1.75rem; }
+.lsn-subtitulo { margin: 0 0 20px; color: #5b6475; }
+
+.lsn-form { display: grid; gap: 16px; }
+.lsn-campo { display: grid; gap: 6px; position: relative; }
+.lsn-campo label { font-weight: 600; }
+.lsn-campo input,
+.lsn-campo textarea { width: 100%; padding: 12px 14px; font: inherit; font-size: 16px; border: 1.5px solid #cfd5df; border-radius: 10px; transition: border-color .15s; }
+.lsn-campo input:focus,
+.lsn-campo textarea:focus { outline: none; border-color: #ff6b00; box-shadow: 0 0 0 3px rgba(255, 107, 0, .18); }
+.lsn-campo textarea { resize: vertical; }
+
+.lsn-invalido { border-color: #d92d20 !important; background: #fff6f5; }
+.lsn-error { color: #d92d20; min-height: 1em; font-size: .875rem; }
+
+.lsn-ayuda { position: absolute; right: 8px; top: -6px; padding: 6px 10px; font-size: .8125rem; color: #fff; background: #1d2433; border-radius: 8px; box-shadow: 0 4px 14px rgba(0, 0, 0, .15); }
+.lsn-ayuda::after { content: ""; position: absolute; bottom: -6px; right: 18px; border: 6px solid transparent; border-bottom: 0; border-top-color: #1d2433; }
+
+.lsn-boton { padding: 13px 18px; font: inherit; font-weight: 700; color: #fff; background: #ff6b00; border: 0; border-radius: 10px; cursor: pointer; }
+.lsn-boton:hover { background: #e55f00; }
+.lsn-boton:disabled { opacity: .6; cursor: wait; }
+
+.lsn-estado { margin: 0; font-weight: 600; }
+.lsn-estado--ok { color: #067647; }
+.lsn-estado--error { color: #d92d20; }
+.lsn-estado--info { color: #5b6475; }
+
+@media (max-width: 600px) {
+    .lsn-contacto { margin: 0; border-radius: 0; box-shadow: none; padding: 24px 16px; }
+}
