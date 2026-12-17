@@ -39,6 +39,9 @@ try {
         $config['pass'],
         [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION]
     );
+
+    $pdo->exec("SET time_zone = '-05:00'");
+
     $consulta = $pdo->prepare(
         'INSERT INTO contactos (nombre, email, mensaje, fecha_envio) VALUES (:nombre, :email, :mensaje, NOW())'
     );
